@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "snippet-saver": {
+      "command": "node",
+      "args": ["C:\\Users\\Grays\\mcp-projects\\snippet-saver\\index.js"]
+    }
+  }
+}

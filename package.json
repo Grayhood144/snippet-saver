@@ -1,0 +1,16 @@
+{
+  "name": "snippet-saver-mcp",
+  "version": "1.0.0",
+  "description": "MCP server for saving and managing code snippets",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": ["mcp", "snippets", "code-snippets"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.4"
+  }
+}
